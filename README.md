@@ -1,7 +1,7 @@
 <h2 align="center">👋 Hi, I'm WLP-Hub</h2>
 
 <p align="center">
-  <b>运维工程师｜AIOps & LLMOps 实践者</b>
+  <b>运维工程师｜AIOps & LLMOps </b>
 </p>
 
 <p align="center">
